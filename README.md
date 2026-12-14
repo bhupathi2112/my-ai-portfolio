@@ -1,2 +1,2 @@
-# Name : Bhupathi sk
+# Name : Bhupathi SK
 # Department : EEE
