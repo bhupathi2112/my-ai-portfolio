@@ -1,0 +1,151 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+REG0001,Entrepreneurship Meetup,ECE,1,2026-05-06,Yes,3
+REG0002,Career Development Session,IT,1,2026-02-14,Yes,
+REG0003,Python Programming Workshop,Mechanical,2,2026-11-05,Yes,5
+REG0004,Data Analytics Workshop,Mechanical,3,2026-04-23,Yes,4
+REG0005,Web Development Bootcamp,Civil,4,2026-01-04,No,
+REG0006,AI and Machine Learning Seminar,IT,1,2026-02-22,Yes,3
+REG0007,Data Analytics Workshop,Mechanical,1,2026-01-23,Yes,3
+REG0008,AI and Machine Learning Seminar,Mechanical,3,2026-07-13,No,
+REG0009,Cloud Computing Seminar,Mechanical,2,2026-11-13,No,
+REG0010,AI and Machine Learning Seminar,Biotechnology,2,2026-05-29,Yes,2
+REG0011,Robotics Workshop,IT,3,2026-07-14,No,
+REG0012,AI and Machine Learning Seminar,Mechanical,2,2026-12-16,Yes,3
+REG0013,Robotics Workshop,Civil,2,2026-07-14,Yes,4
+REG0014,Entrepreneurship Meetup,Biotechnology,1,2026-01-29,Yes,
+REG0015,Robotics Workshop,CSE,2,2026-07-25,No,
+REG0016,Cloud Computing Seminar,ECE,4,2026-10-18,No,
+REG0017,Web Development Bootcamp,EEE,2,2026-08-23,Yes,
+REG0018,Cybersecurity Awareness,Mechanical,4,2026-10-27,Yes,3
+REG0019,Innovation and Startup Expo,IT,1,2026-03-12,Yes,
+REG0020,Web Development Bootcamp,Biotechnology,4,2026-03-20,Yes,
+REG0021,Innovation and Startup Expo,EEE,1,2026-08-28,Yes,5
+REG0022,Cloud Computing Seminar,CSE,3,2026-05-17,Yes,5
+REG0023,Web Development Bootcamp,Mechanical,1,2026-09-14,Yes,3
+REG0024,Innovation and Startup Expo,Mechanical,2,2026-06-02,No,
+REG0025,Python Programming Workshop,Mechanical,3,2026-09-29,Yes,5
+REG0026,Entrepreneurship Meetup,CSE,2,2026-06-07,Yes,3
+REG0027,AI and Machine Learning Seminar,Civil,4,2026-02-10,No,
+REG0028,Web Development Bootcamp,ECE,4,2026-09-30,No,
+REG0029,Robotics Workshop,Mechanical,4,2026-03-26,No,
+REG0030,Entrepreneurship Meetup,Civil,3,2026-10-04,No,
+REG0031,Innovation and Startup Expo,IT,1,2026-08-13,Yes,3
+REG0032,Innovation and Startup Expo,ECE,2,2026-10-29,Yes,1
+REG0033,AI and Machine Learning Seminar,CSE,3,2026-04-28,Yes,1
+REG0034,Innovation and Startup Expo,ECE,4,2026-04-20,Yes,4
+REG0035,AI and Machine Learning Seminar,CSE,4,2026-04-08,Yes,4
+REG0036,AI and Machine Learning Seminar,CSE,4,2026-12-11,Yes,1
+REG0037,Entrepreneurship Meetup,ECE,4,2026-05-08,Yes,1
+REG0038,AI and Machine Learning Seminar,IT,1,2026-05-08,Yes,4
+REG0039,AI and Machine Learning Seminar,Biotechnology,2,2026-01-08,Yes,
+REG0040,Python Programming Workshop,ECE,4,2026-07-25,Yes,2
+REG0041,Cybersecurity Awareness,Civil,4,2026-05-27,Yes,4
+REG0042,Innovation and Startup Expo,CSE,3,2026-10-24,Yes,1
+REG0043,Web Development Bootcamp,CSE,1,2026-09-29,Yes,5
+REG0044,Career Development Session,CSE,2,2026-02-05,No,
+REG0045,Entrepreneurship Meetup,Mechanical,1,2026-10-19,Yes,
+REG0046,Innovation and Startup Expo,EEE,3,2026-10-17,Yes,5
+REG0047,Cybersecurity Awareness,ECE,3,2026-05-16,Yes,2
+REG0048,Python Programming Workshop,IT,1,2026-02-07,Yes,
+REG0049,Cloud Computing Seminar,CSE,2,2026-03-09,Yes,3
+REG0050,Career Development Session,Biotechnology,1,2026-06-04,Yes,5
+REG0051,Robotics Workshop,CSE,1,2026-03-10,Yes,1
+REG0052,Entrepreneurship Meetup,Civil,3,2026-11-06,Yes,3
+REG0053,Data Analytics Workshop,EEE,1,2026-09-16,Yes,3
+REG0054,Python Programming Workshop,EEE,2,2026-01-23,Yes,3
+REG0055,Cybersecurity Awareness,Mechanical,1,2026-10-10,Yes,4
+REG0056,Innovation and Startup Expo,CSE,3,2026-03-18,Yes,
+REG0057,Robotics Workshop,EEE,1,2026-01-22,Yes,2
+REG0058,Entrepreneurship Meetup,Civil,1,2026-04-18,No,
+REG0059,Web Development Bootcamp,ECE,2,2026-11-14,Yes,4
+REG0060,Cybersecurity Awareness,CSE,2,2026-04-01,No,
+REG0061,Entrepreneurship Meetup,EEE,2,2026-12-09,Yes,4
+REG0062,Cybersecurity Awareness,Biotechnology,1,2026-02-25,No,
+REG0063,Entrepreneurship Meetup,Biotechnology,4,2026-04-24,No,
+REG0064,Entrepreneurship Meetup,CSE,2,2026-04-27,Yes,
+REG0065,Cloud Computing Seminar,Civil,4,2026-05-23,Yes,1
+REG0066,Python Programming Workshop,CSE,3,2026-06-19,Yes,
+REG0067,Python Programming Workshop,CSE,4,2026-05-16,Yes,
+REG0068,Innovation and Startup Expo,CSE,4,2026-11-07,Yes,4
+REG0069,Robotics Workshop,CSE,4,2026-04-08,No,
+REG0070,Entrepreneurship Meetup,EEE,4,2026-10-03,Yes,
+REG0071,Cloud Computing Seminar,Civil,1,2026-11-16,Yes,3
+REG0072,Cybersecurity Awareness,EEE,4,2026-12-08,Yes,3
+REG0073,Cybersecurity Awareness,Civil,2,2026-08-04,Yes,2
+REG0074,Robotics Workshop,EEE,2,2026-01-01,Yes,5
+REG0075,Data Analytics Workshop,IT,2,2026-08-27,Yes,3
+REG0076,AI and Machine Learning Seminar,EEE,3,2026-12-04,Yes,2
+REG0077,Robotics Workshop,ECE,2,2026-05-01,Yes,
+REG0078,AI and Machine Learning Seminar,IT,4,2026-11-09,Yes,4
+REG0079,Entrepreneurship Meetup,Civil,4,2026-10-22,No,
+REG0080,Cybersecurity Awareness,ECE,2,2026-02-24,Yes,1
+REG0081,Data Analytics Workshop,CSE,2,2026-09-23,No,
+REG0082,Data Analytics Workshop,ECE,4,2026-03-04,No,
+REG0083,Cloud Computing Seminar,Biotechnology,4,2026-11-01,Yes,
+REG0084,Innovation and Startup Expo,IT,2,2026-08-07,Yes,5
+REG0085,Robotics Workshop,Biotechnology,4,2026-05-07,Yes,3
+REG0086,Entrepreneurship Meetup,EEE,3,2026-05-27,Yes,1
+REG0087,Entrepreneurship Meetup,IT,2,2026-03-19,Yes,2
+REG0088,Innovation and Startup Expo,IT,4,2026-06-19,Yes,4
+REG0089,Career Development Session,Civil,1,2026-07-19,Yes,
+REG0090,Cybersecurity Awareness,IT,1,2026-10-22,No,
+REG0091,Cybersecurity Awareness,Biotechnology,4,2026-06-02,No,
+REG0092,Data Analytics Workshop,ECE,3,2026-04-23,Yes,5
+REG0093,Cybersecurity Awareness,Civil,2,2026-12-09,Yes,3
+REG0094,Career Development Session,Mechanical,1,2026-03-07,No,
+REG0095,Career Development Session,Civil,1,2026-10-31,No,
+REG0096,Python Programming Workshop,EEE,4,2026-04-04,Yes,4
+REG0097,Robotics Workshop,Biotechnology,4,2026-07-14,Yes,3
+REG0098,Python Programming Workshop,EEE,2,2026-10-04,Yes,1
+REG0099,Entrepreneurship Meetup,ECE,1,2026-01-16,Yes,1
+REG0100,AI and Machine Learning Seminar,Mechanical,2,2026-12-09,Yes,4
+REG0101,Career Development Session,Mechanical,1,2026-03-27,Yes,3
+REG0102,Career Development Session,CSE,3,2026-02-25,Yes,3
+REG0103,Cybersecurity Awareness,Civil,2,2026-07-12,Yes,
+REG0104,Robotics Workshop,Biotechnology,1,2026-02-22,Yes,2
+REG0105,Python Programming Workshop,EEE,4,2026-10-17,No,
+REG0106,Cybersecurity Awareness,Biotechnology,4,2026-01-07,Yes,3
+REG0107,Data Analytics Workshop,Civil,2,2026-11-22,Yes,
+REG0108,Innovation and Startup Expo,Biotechnology,4,2026-11-12,Yes,3
+REG0109,Robotics Workshop,EEE,2,2026-10-31,Yes,
+REG0110,Robotics Workshop,IT,2,2026-02-14,No,
+REG0111,Python Programming Workshop,IT,3,2026-06-22,Yes,4
+REG0112,Robotics Workshop,Mechanical,3,2026-06-24,Yes,3
+REG0113,Entrepreneurship Meetup,Civil,4,2026-02-13,Yes,2
+REG0114,Data Analytics Workshop,IT,1,2026-11-27,Yes,4
+REG0115,Career Development Session,EEE,4,2026-06-06,Yes,2
+REG0116,Cloud Computing Seminar,Civil,4,2026-06-19,Yes,5
+REG0117,Cloud Computing Seminar,CSE,2,2026-04-09,Yes,1
+REG0118,Innovation and Startup Expo,Mechanical,3,2026-10-29,Yes,3
+REG0119,Robotics Workshop,ECE,3,2026-04-10,No,
+REG0120,Robotics Workshop,CSE,1,2026-03-06,Yes,5
+REG0121,Data Analytics Workshop,CSE,1,2026-11-23,Yes,2
+REG0122,Web Development Bootcamp,CSE,3,2026-06-24,Yes,4
+REG0123,AI and Machine Learning Seminar,Biotechnology,1,2026-09-02,No,
+REG0124,Web Development Bootcamp,Biotechnology,3,2026-03-19,Yes,1
+REG0125,Career Development Session,Mechanical,2,2026-08-02,Yes,5
+REG0126,Career Development Session,IT,3,2026-06-02,Yes,4
+REG0127,Entrepreneurship Meetup,EEE,1,2026-04-17,Yes,1
+REG0128,Python Programming Workshop,IT,4,2026-03-22,Yes,1
+REG0129,Robotics Workshop,Civil,3,2026-04-29,Yes,1
+REG0130,Career Development Session,Civil,2,2026-05-16,Yes,2
+REG0131,Web Development Bootcamp,CSE,1,2026-05-17,Yes,2
+REG0132,Data Analytics Workshop,CSE,4,2026-05-28,Yes,5
+REG0133,Innovation and Startup Expo,IT,4,2026-09-14,Yes,3
+REG0134,Career Development Session,EEE,1,2026-06-15,Yes,4
+REG0135,Career Development Session,CSE,3,2026-10-22,Yes,
+REG0136,Innovation and Startup Expo,Civil,4,2026-08-29,Yes,2
+REG0137,Career Development Session,IT,4,2026-04-03,No,
+REG0138,Cloud Computing Seminar,IT,3,2026-08-29,No,
+REG0139,Cybersecurity Awareness,Civil,4,2026-06-18,Yes,2
+REG0140,Python Programming Workshop,IT,1,2026-10-09,Yes,
+REG0141,Python Programming Workshop,Civil,4,2026-09-21,Yes,4
+REG0142,Data Analytics Workshop,Civil,4,2026-11-15,Yes,3
+REG0143,Robotics Workshop,IT,4,2026-03-09,Yes,5
+REG0144,Entrepreneurship Meetup,Civil,2,2026-11-08,Yes,
+REG0145,Entrepreneurship Meetup,Biotechnology,1,2026-02-17,Yes,4
+REG0146,Robotics Workshop,Mechanical,3,2026-09-13,Yes,2
+REG0147,Data Analytics Workshop,Mechanical,2,2026-05-05,Yes,4
+REG0148,Web Development Bootcamp,Biotechnology,1,2026-09-18,Yes,
+REG0149,Innovation and Startup Expo,EEE,1,2026-06-24,Yes,4
+REG0150,Data Analytics Workshop,Biotechnology,2,2026-10-24,Yes,5
